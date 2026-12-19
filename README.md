@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-This project performs an in-depth Exploratory Data Analysis (EDA) on a Telecom Customer Churn dataset to identify the key factors influencing customer attrition.
+This project performs an in-depth Exploratory Data Analysis (EDA) on a Telecom Customer Churn dataset to identify the customer segments with different observed churn rates.
 
 Customer churn is a major challenge for telecom companies. Understanding why customers leave helps businesses improve customer retention strategies and reduce revenue loss.
 
@@ -13,7 +13,7 @@ This project analyzes customer demographics, contract types, payment methods, te
 ## 🎯 Objectives
 
 - Analyze customer churn behavior.
-- Identify factors contributing to customer attrition.
+- Identify customer segments with higher observed churn rates.
 - Perform data cleaning and preprocessing.
 - Create meaningful visualizations.
 - Generate business insights for customer retention.
@@ -28,10 +28,15 @@ This project analyzes customer demographics, contract types, payment methods, te
 - NumPy
 - Matplotlib
 - Seaborn
-- Google Colab
 - Jupyter Notebook
 
 ---
+
+## Run the notebook
+
+1. Clone the repository and open a terminal in the project folder.
+2. With Python 3.11 or newer, run `python -m pip install -r requirements.txt`.
+3. Run `jupyter notebook TCA.ipynb`, then **Run All**. The notebook reads the committed `Customerchurn.csv`; no manual upload or Colab setup is needed.
 
 ## 📂 Dataset Features
 
@@ -76,7 +81,7 @@ The following preprocessing steps were performed:
 Analyzed the overall distribution of churned and retained customers.
 
 ### Monthly Charges vs Churn
-Studied how monthly charges affect churn behavior.
+Compared monthly charges by churn status.
 
 ### Contract Type Analysis
 Compared churn across:
@@ -215,6 +220,7 @@ Telecom-Customer-Churn-Analysis/
 │
 ├── Customerchurn.csv
 ├── TCA.ipynb
+├── requirements.txt
 └── README.md
 ```
 
@@ -234,7 +240,7 @@ Telecom-Customer-Churn-Analysis/
 
 ## 📊 Results
 
-The analysis successfully identified major factors responsible for customer churn, including:
+The analysis identified differences in observed churn rates across:
 
 - Contract Type
 - Payment Method
@@ -242,7 +248,7 @@ The analysis successfully identified major factors responsible for customer chur
 - Customer Tenure
 - Additional Support Services
 
-These findings can help telecom companies improve customer retention and reduce churn rates.
+These descriptive findings can help prioritize follow-up research. They do not establish what causes churn.
 
 ---
 
