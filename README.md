@@ -2,11 +2,7 @@
 
 ## 📌 Overview
 
-This project performs an in-depth Exploratory Data Analysis (EDA) on a Telecom Customer Churn dataset to identify the customer segments with different observed churn rates.
-
-Customer churn is a major challenge for telecom companies. Understanding why customers leave helps businesses improve customer retention strategies and reduce revenue loss.
-
-This project analyzes customer demographics, contract types, payment methods, tenure, internet services, and additional service subscriptions to uncover churn patterns and generate actionable business insights.
+This exploratory data analysis compares observed churn rates across **7,043 telecom customers**. In the dataset, **1,869 customers churned (26.54%)**. The notebook examines how churn varies by tenure, contract, payment method, internet service, and support subscriptions.
 
 ---
 
@@ -34,9 +30,16 @@ This project analyzes customer demographics, contract types, payment methods, te
 
 ## Run the notebook
 
-1. Clone the repository and open a terminal in the project folder.
-2. With Python 3.11 or newer, run `python -m pip install -r requirements.txt`.
-3. Run `jupyter notebook TCA.ipynb`, then **Run All**. The notebook reads the committed `Customerchurn.csv`; no manual upload or Colab setup is needed.
+With Python 3.11 or newer, run these commands:
+
+```bash
+git clone https://github.com/anil-yadav06/Telecom-Customer-Churn-Analysis.git
+cd Telecom-Customer-Churn-Analysis
+python -m pip install -r requirements.txt
+jupyter notebook TCA.ipynb
+```
+
+In Jupyter, choose **Run All**. The [notebook](TCA.ipynb) reads the included [dataset](Customerchurn.csv) from the project folder; no manual upload or Colab setup is required.
 
 ## 📂 Dataset Features
 
@@ -97,7 +100,16 @@ Analyzed churn patterns among:
 - Credit Card (Automatic)
 
 ### Tenure Analysis
-Investigated customer churn across different tenure periods.
+
+Tenure bands include both listed endpoints. The churn rate is the number who churned divided by the number of customers in the same band.
+
+| Tenure (months) | Customers | Churned | Churn rate |
+| --- | ---: | ---: | ---: |
+| 0–12 | 2,186 | 1,037 | 47.44% |
+| 13–24 | 1,024 | 294 | 28.71% |
+| 25–48 | 1,594 | 325 | 20.39% |
+| 49–72 | 2,239 | 213 | 9.51% |
+| **Total** | **7,043** | **1,869** | **26.54%** |
 
 ### Internet Service Analysis
 Compared churn among:
@@ -121,51 +133,51 @@ Generated heatmaps to understand relationships among numerical features.
 
 ---
 
-# 📷 Project Screenshots
+## 📷 Project Screenshots
 
-## Churn Distribution
+### Churn Distribution
 
 ![Churn Distribution](images/churn_distribution.png)
 
 ---
 
-## Monthly Charges vs Churn
+### Monthly Charges vs Churn
 
 ![Monthly Charges vs Churn](images/monthly_charges_vs_churn.png)
 
 ---
 
-## Contract Type Analysis
+### Contract Type Analysis
 
 ![Contract Analysis](images/contract_analysis.png)
 
 ---
 
-## Payment Method Analysis
+### Payment Method Analysis
 
 ![Payment Method Analysis](images/payment_method_analysis.png)
 
 ---
 
-## Payment Method Churn Percentage
+### Payment Method Churn Percentage
 
 ![Payment Method Churn](images/payment_method_churn.png)
 
 ---
 
-## Tenure Distribution Analysis
+### Tenure Distribution Analysis
 
 ![Tenure Analysis](images/tenure_analysis.png)
 
 ---
 
-## Churn Percentage by Tenure Group
+### Churn Percentage by Tenure Group
 
 ![Tenure Group Churn](images/tenure_group_churn.png)
 
 ---
 
-## Services vs Churn Dashboard
+### Services vs Churn Dashboard
 
 ![Services vs Churn](images/services_vs_churn.png)
 
@@ -173,33 +185,11 @@ Generated heatmaps to understand relationships among numerical features.
 
 ## 🔍 Key Business Insights
 
-### Contract Type
-- Month-to-Month customers show the highest churn rate.
-- Customers with longer contracts are significantly more likely to stay.
-
-### Payment Method
-- Electronic Check users have the highest churn percentage.
-- Automatic payment methods show lower churn.
-
-### Internet Service
-- Fiber Optic customers exhibit the highest churn.
-- DSL users are comparatively more loyal.
-
-### Tenure
-- Customers with shorter tenure are more likely to churn.
-- Churn decreases as customer tenure increases.
-
-### Monthly Charges
-- Higher monthly charges are associated with increased churn probability.
-
-### Additional Services
-Customers without:
-- Online Security
-- Online Backup
-- Device Protection
-- Tech Support
-
-show significantly higher churn rates.
+- **Contract:** Month-to-month customers had the highest observed churn rate (42.71%), compared with 11.27% for one-year contracts and 2.83% for two-year contracts.
+- **Payment:** Electronic check customers had the highest observed churn rate (45.29%). Rates were lower for both automatic payment methods.
+- **Internet service:** Fiber optic customers had a higher observed churn rate (41.89%) than DSL customers (18.96%).
+- **Tenure:** Customers at 0–12 months had a 47.44% churn rate, compared with 9.51% for those at 49–72 months.
+- **Support services:** Among customers with internet service, those without tech support had a higher observed churn rate (41.64%) than those with it (15.17%).
 
 ---
 
@@ -256,8 +246,7 @@ These descriptive findings can help prioritize follow-up research. They do not e
 
 ### Anil Durgesh Yadav
 
-B.Tech Artificial Intelligence & Data Science  
-Mumbai University
+B.E. in Artificial Intelligence & Data Science, University of Mumbai
 
 ### Skills
 
